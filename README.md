@@ -1,5 +1,7 @@
 # yula-holding-governance
 
+> **Arşiv notu (2026-12-01): bu depo yürürlükte değildir.** Buradaki `anayasa/`, `kararlar/`, `sozlesmeler/` ve `ajanlar/` içerikleri Yula Lab'ın eski (v1) yönetişim taslağıdır ve bağlayıcı değildir. Güncel kurallar bu depoda tutulmuyor; depo yalnız tarihsel kayıt olarak duruyor ve güncellenmiyor.
+
 YULA AI Holding'in **anayasal katmanı**: ilkeler, risk matrisi, otonomi politikası, bütçe tavanları, karar kayıtları (ADR) ve orkestratör sözleşmeleri. Org/politika değişiklikleri burada **versiyonlu değişiklik** olarak yaşar (FABLE_PLAN §2A: kurucu direktifi → Karar Kaydı → commit).
 
 ## Yapı
